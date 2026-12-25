@@ -6,8 +6,9 @@ import urllib.request
 USERNAME = os.environ.get("GITHUB_USERNAME", "fiturbra438-art")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TOP_N = 5
-OTHERS_LABEL = "Others"  # Bisa diganti jadi "Another" atau "Dan Lainnya"
+OTHERS_LABEL = "Others"
 EXCLUDE_LANGS = {"jupyter notebook"}
+
 LANG_COLORS = {
     "Python": "#3572A5",
     "JavaScript": "#F1E05A",
@@ -174,4 +175,53 @@ def build_svg(items, dark=True):
     }}
     @keyframes pingPulse {{
       0% {{ transform: scale(1); opacity: 0.9; }}
-      100% {{ transform: scale(2.4); opacity: 0;
+      100% {{ transform: scale(2.4); opacity: 0; }}
+    }}
+    @keyframes borderGlow {{
+      0%, 100% {{ stroke-opacity: 0.5; }}
+      50% {{ stroke-opacity: 1; }}
+    }}
+    @keyframes blink {{
+      0%, 100% {{ opacity: 1; }}
+      50% {{ opacity: 0.25; }}
+    }}
+    @keyframes accentMove {{
+      from {{ transform: translateX(-180px); }}
+      to {{ transform: translateX({bar_max_w - 40}px); }}
+    }}
+  </style>
+
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="{bg}" stroke="{border}" stroke-width="1.8" class="card-border" />
+  <circle cx="{pad_x + 5}" cy="31" r="4.5" fill="#6A5ACD" class="live-dot" />
+  <text x="{pad_x + 18}" y="36" class="title">Most Used Languages</text>
+
+  <g transform="translate({pad_x}, 48)">
+    <rect x="0" y="0" width="{bar_max_w}" height="3" rx="1.5" fill="{track_c}" />
+    <g clip-path="url(#accent-clip)">
+      <rect x="0" y="0" width="220" height="3" fill="url(#accent-comet)" class="accent-slide" />
+    </g>
+  </g>
+  {"".join(rows)}
+</svg>
+"""
+
+
+def main():
+    totals = fetch_language_totals()
+    sorted_langs = sorted(totals.items(), key=lambda x: x[1], reverse=True)
+    grand_total = sum(v for _, v in sorted_langs) or 1
+
+    top_items = [(name, (val / grand_total) * 100) for name, val in sorted_langs[:TOP_N]]
+    rest_total = sum(val for _, val in sorted_langs[TOP_N:])
+    if rest_total > 0:
+        top_items.append((OTHERS_LABEL, (rest_total / grand_total) * 100))
+
+    os.makedirs("assets", exist_ok=True)
+    with open("assets/top-langs-dark.svg", "w", encoding="utf-8") as f:
+        f.write(build_svg(top_items, dark=True))
+    with open("assets/top-langs-light.svg", "w", encoding="utf-8") as f:
+        f.write(build_svg(top_items, dark=False))
+
+
+if __name__ == "__main__":
+    main()
