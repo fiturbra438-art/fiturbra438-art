@@ -8,7 +8,6 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TOP_N = 5
 OTHERS_LABEL = "Others"  # Bisa diganti jadi "Another" atau "Dan Lainnya"
 EXCLUDE_LANGS = {"jupyter notebook"}
-
 LANG_COLORS = {
     "Python": "#3572A5",
     "JavaScript": "#F1E05A",
