@@ -86,9 +86,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=default&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
-    <img alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=5&hide=jupyter%20notebook&card_width=850&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=5&hide=jupyter%20notebook&card_width=850&theme=default&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
+    <img alt="Top Languages" width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=5&hide=jupyter%20notebook&card_width=850&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10" />
   </picture>
 </div>
 
