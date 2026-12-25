@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="348" viewBox="0 0 850 348" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-0"><rect x="28" y="78" width="279.62" height="10" rx="5" /></clipPath><clipPath id="clip-1"><rect x="28" y="122" width="241.36" height="10" rx="5" /></clipPath><clipPath id="clip-2"><rect x="28" y="166" width="79.82" height="10" rx="5" /></clipPath><clipPath id="clip-3"><rect x="28" y="210" width="55.38" height="10" rx="5" /></clipPath><clipPath id="clip-4"><rect x="28" y="254" width="54.56" height="10" rx="5" /></clipPath><clipPath id="clip-5"><rect x="28" y="298" width="83.26" height="10" rx="5" /></clipPath>
+  </defs>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6A5ACD; }
+    .lang-name { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292F; }
+    .lang-pct { font: 500 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #57606A; }
+    .row { opacity: 0; animation: fadeIn 0.5s ease-out forwards; }
+    .bar-grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .shimmer { transform: translateX(-100%); animation: sweep 3.2s ease-in-out infinite; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes sweep { 0% { transform: translateX(-100%); } 45%, 100% { transform: translateX(120%); } }
+  </style>
+  <rect x="1" y="1" width="848" height="346" rx="10" fill="#FFFFFF" stroke="#6A5ACD" stroke-width="1.5" />
+  <text x="28" y="36" class="title">Most Used Languages</text>
+  
+  <g class="row" style="animation-delay: 0.0s;">
+    <circle cx="33" cy="65" r="5" fill="#DEA584" />
+    <text x="46" y="69" class="lang-name">Rust</text>
+    <text x="822" y="69" text-anchor="end" class="lang-pct">35.22%</text>
+    <rect x="28" y="78" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.1s;">
+      <rect x="28" y="78" width="279.62" height="10" rx="5" fill="#DEA584" />
+      <rect x="28" y="78" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-0)" class="shimmer" style="animation-delay: 1.2s;" />
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.12s;">
+    <circle cx="33" cy="109" r="5" fill="#00B4AB" />
+    <text x="46" y="113" class="lang-name">Dart</text>
+    <text x="822" y="113" text-anchor="end" class="lang-pct">30.40%</text>
+    <rect x="28" y="122" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.22s;">
+      <rect x="28" y="122" width="241.36" height="10" rx="5" fill="#00B4AB" />
+      <rect x="28" y="122" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-1)" class="shimmer" style="animation-delay: 1.3199999999999998s;" />
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.24s;">
+    <circle cx="33" cy="153" r="5" fill="#6A5ACD" />
+    <text x="46" y="157" class="lang-name">PLpgSQL</text>
+    <text x="822" y="157" text-anchor="end" class="lang-pct">10.05%</text>
+    <rect x="28" y="166" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.33999999999999997s;">
+      <rect x="28" y="166" width="79.82" height="10" rx="5" fill="#6A5ACD" />
+      <rect x="28" y="166" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-2)" class="shimmer" style="animation-delay: 1.44s;" />
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.36s;">
+    <circle cx="33" cy="197" r="5" fill="#41B883" />
+    <text x="46" y="201" class="lang-name">Vue</text>
+    <text x="822" y="201" text-anchor="end" class="lang-pct">6.97%</text>
+    <rect x="28" y="210" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.45999999999999996s;">
+      <rect x="28" y="210" width="55.38" height="10" rx="5" fill="#41B883" />
+      <rect x="28" y="210" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-3)" class="shimmer" style="animation-delay: 1.56s;" />
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.48s;">
+    <circle cx="33" cy="241" r="5" fill="#563D7C" />
+    <text x="46" y="245" class="lang-name">CSS</text>
+    <text x="822" y="245" text-anchor="end" class="lang-pct">6.87%</text>
+    <rect x="28" y="254" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.58s;">
+      <rect x="28" y="254" width="54.56" height="10" rx="5" fill="#563D7C" />
+      <rect x="28" y="254" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-4)" class="shimmer" style="animation-delay: 1.68s;" />
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.6s;">
+    <circle cx="33" cy="285" r="5" fill="#8B949E" />
+    <text x="46" y="289" class="lang-name">Others</text>
+    <text x="822" y="289" text-anchor="end" class="lang-pct">10.49%</text>
+    <rect x="28" y="298" width="794" height="10" rx="5" fill="#EAECEF" />
+    <g class="bar-grow" style="animation-delay: 0.7s;">
+      <rect x="28" y="298" width="83.26" height="10" rx="5" fill="#8B949E" />
+      <rect x="28" y="298" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-5)" class="shimmer" style="animation-delay: 1.7999999999999998s;" />
+    </g>
+  </g>
+</svg>
