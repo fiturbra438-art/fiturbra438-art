@@ -82,6 +82,18 @@
 
 ###
 
+<h3 align="left">most used languages</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=default&title_color=6A5ACD&border_color=6A5ACD&border_radius=10">
+    <img alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fiturbra438-art&layout=normal&langs_count=20&card_width=500&theme=tokyonight&title_color=6A5ACD&border_color=6A5ACD&border_radius=10" />
+  </picture>
+</div>
+
+###
+
 <div align="center">
   <img src="https://i.pinimg.com/originals/63/60/a1/6360a15bab6a013ad96e857ba398537d.gif" width="100%" style="display: block; width: 100%; border: none; border-radius: 4px;" />
 </div>
