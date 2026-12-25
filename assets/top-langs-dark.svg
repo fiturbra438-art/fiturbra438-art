@@ -1,84 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="348" viewBox="0 0 850 348" role="img" aria-label="Most Used Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="370" viewBox="0 0 850 370" role="img" aria-label="Most Used Languages">
   <defs>
     <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="clip-0"><rect x="28" y="78" width="279.62" height="10" rx="5" /></clipPath><clipPath id="clip-1"><rect x="28" y="122" width="241.36" height="10" rx="5" /></clipPath><clipPath id="clip-2"><rect x="28" y="166" width="79.82" height="10" rx="5" /></clipPath><clipPath id="clip-3"><rect x="28" y="210" width="55.38" height="10" rx="5" /></clipPath><clipPath id="clip-4"><rect x="28" y="254" width="54.56" height="10" rx="5" /></clipPath><clipPath id="clip-5"><rect x="28" y="298" width="83.26" height="10" rx="5" /></clipPath>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A5ACD" />
+      <stop offset="50%" stop-color="#7AA2F7" />
+      <stop offset="100%" stop-color="#6A5ACD" />
+      <animate attributeName="x1" values="-100%;100%" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;200%" dur="3s" repeatCount="indefinite" />
+    </linearGradient>
+    <pattern id="diag-stripes" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M-4,4 l8,-8 M0,16 l16,-16 M12,20 l8,-8" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="5" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="16 0" dur="0.85s" repeatCount="indefinite" />
+    </pattern>
+    <clipPath id="clip-0"><rect x="28" y="88" width="279.62" height="12" rx="6" /></clipPath><clipPath id="clip-1"><rect x="28" y="134" width="241.36" height="12" rx="6" /></clipPath><clipPath id="clip-2"><rect x="28" y="180" width="79.82" height="12" rx="6" /></clipPath><clipPath id="clip-3"><rect x="28" y="226" width="55.38" height="12" rx="6" /></clipPath><clipPath id="clip-4"><rect x="28" y="272" width="54.56" height="12" rx="6" /></clipPath><clipPath id="clip-5"><rect x="28" y="318" width="83.26" height="12" rx="6" /></clipPath>
   </defs>
   <style>
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6A5ACD; }
-    .lang-name { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C0CAF5; }
-    .lang-pct { font: 500 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #A9B1D6; }
+    .title { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9D7CD8; }
+    .lang-name { font: 600 13.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C0CAF5; }
+    .lang-pct { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #A9B1D6; }
     .row { opacity: 0; animation: fadeIn 0.5s ease-out forwards; }
-    .bar-grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-    .shimmer { transform: translateX(-100%); animation: sweep 3.2s ease-in-out infinite; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    @keyframes sweep { 0% { transform: translateX(-100%); } 45%, 100% { transform: translateX(120%); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
   </style>
-  <rect x="1" y="1" width="848" height="346" rx="10" fill="#1A1B27" stroke="#6A5ACD" stroke-width="1.5" />
-  <text x="28" y="36" class="title">Most Used Languages</text>
+  <rect x="1" y="1" width="848" height="368" rx="12" fill="#1A1B27" stroke="#6A5ACD" stroke-width="1.5" />
+  <circle cx="33" cy="31" r="4.5" fill="#6A5ACD">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="46" y="36" class="title">Most Used Languages</text>
+  <rect x="28" y="48" width="794" height="2.5" rx="1.25" fill="url(#accent-line)" />
   
   <g class="row" style="animation-delay: 0.0s;">
-    <circle cx="33" cy="65" r="5" fill="#DEA584" />
-    <text x="46" y="69" class="lang-name">Rust</text>
-    <text x="822" y="69" text-anchor="end" class="lang-pct">35.22%</text>
-    <rect x="28" y="78" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.1s;">
-      <rect x="28" y="78" width="279.62" height="10" rx="5" fill="#DEA584" />
-      <rect x="28" y="78" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-0)" class="shimmer" style="animation-delay: 1.2s;" />
+    <circle cx="34" cy="75" r="5" fill="#DEA584" />
+    <circle cx="34" cy="75" r="5" fill="none" stroke="#DEA584" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.0s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.0s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="79" class="lang-name">Rust</text>
+    <text x="822" y="79" text-anchor="end" class="lang-pct">35.22%</text>
+    <rect x="28" y="88" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-0)">
+      <rect x="28" y="88" width="0" height="12" rx="6" fill="#DEA584">
+        <animate attributeName="width" from="0" to="279.62" dur="0.9s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="88" width="279.62" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.5s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="88" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+      </rect>
     </g>
   </g>
-  <g class="row" style="animation-delay: 0.12s;">
-    <circle cx="33" cy="109" r="5" fill="#00B4AB" />
-    <text x="46" y="113" class="lang-name">Dart</text>
-    <text x="822" y="113" text-anchor="end" class="lang-pct">30.40%</text>
-    <rect x="28" y="122" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.22s;">
-      <rect x="28" y="122" width="241.36" height="10" rx="5" fill="#00B4AB" />
-      <rect x="28" y="122" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-1)" class="shimmer" style="animation-delay: 1.3199999999999998s;" />
-    </g>
-  </g>
-  <g class="row" style="animation-delay: 0.24s;">
-    <circle cx="33" cy="153" r="5" fill="#6A5ACD" />
-    <text x="46" y="157" class="lang-name">PLpgSQL</text>
-    <text x="822" y="157" text-anchor="end" class="lang-pct">10.05%</text>
-    <rect x="28" y="166" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.33999999999999997s;">
-      <rect x="28" y="166" width="79.82" height="10" rx="5" fill="#6A5ACD" />
-      <rect x="28" y="166" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-2)" class="shimmer" style="animation-delay: 1.44s;" />
+  <g class="row" style="animation-delay: 0.18s;">
+    <circle cx="34" cy="121" r="5" fill="#00B4AB" />
+    <circle cx="34" cy="121" r="5" fill="none" stroke="#00B4AB" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.18s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.18s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="125" class="lang-name">Dart</text>
+    <text x="822" y="125" text-anchor="end" class="lang-pct">30.40%</text>
+    <rect x="28" y="134" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-1)">
+      <rect x="28" y="134" width="0" height="12" rx="6" fill="#00B4AB">
+        <animate attributeName="width" from="0" to="241.36" dur="0.9s" begin="0.18s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="134" width="241.36" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.6799999999999999s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="134" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="0.78s" repeatCount="indefinite" />
+      </rect>
     </g>
   </g>
   <g class="row" style="animation-delay: 0.36s;">
-    <circle cx="33" cy="197" r="5" fill="#41B883" />
-    <text x="46" y="201" class="lang-name">Vue</text>
-    <text x="822" y="201" text-anchor="end" class="lang-pct">6.97%</text>
-    <rect x="28" y="210" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.45999999999999996s;">
-      <rect x="28" y="210" width="55.38" height="10" rx="5" fill="#41B883" />
-      <rect x="28" y="210" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-3)" class="shimmer" style="animation-delay: 1.56s;" />
+    <circle cx="34" cy="167" r="5" fill="#6A5ACD" />
+    <circle cx="34" cy="167" r="5" fill="none" stroke="#6A5ACD" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.36s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.36s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="171" class="lang-name">PLpgSQL</text>
+    <text x="822" y="171" text-anchor="end" class="lang-pct">10.05%</text>
+    <rect x="28" y="180" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-2)">
+      <rect x="28" y="180" width="0" height="12" rx="6" fill="#6A5ACD">
+        <animate attributeName="width" from="0" to="79.82" dur="0.9s" begin="0.36s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="180" width="79.82" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.86s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="180" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="0.96s" repeatCount="indefinite" />
+      </rect>
     </g>
   </g>
-  <g class="row" style="animation-delay: 0.48s;">
-    <circle cx="33" cy="241" r="5" fill="#563D7C" />
-    <text x="46" y="245" class="lang-name">CSS</text>
-    <text x="822" y="245" text-anchor="end" class="lang-pct">6.87%</text>
-    <rect x="28" y="254" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.58s;">
-      <rect x="28" y="254" width="54.56" height="10" rx="5" fill="#563D7C" />
-      <rect x="28" y="254" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-4)" class="shimmer" style="animation-delay: 1.68s;" />
+  <g class="row" style="animation-delay: 0.54s;">
+    <circle cx="34" cy="213" r="5" fill="#41B883" />
+    <circle cx="34" cy="213" r="5" fill="none" stroke="#41B883" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.54s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.54s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="217" class="lang-name">Vue</text>
+    <text x="822" y="217" text-anchor="end" class="lang-pct">6.97%</text>
+    <rect x="28" y="226" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-3)">
+      <rect x="28" y="226" width="0" height="12" rx="6" fill="#41B883">
+        <animate attributeName="width" from="0" to="55.38" dur="0.9s" begin="0.54s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="226" width="55.38" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.04s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="226" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="1.1400000000000001s" repeatCount="indefinite" />
+      </rect>
     </g>
   </g>
-  <g class="row" style="animation-delay: 0.6s;">
-    <circle cx="33" cy="285" r="5" fill="#8B8FA3" />
-    <text x="46" y="289" class="lang-name">Others</text>
-    <text x="822" y="289" text-anchor="end" class="lang-pct">10.49%</text>
-    <rect x="28" y="298" width="794" height="10" rx="5" fill="#292E42" />
-    <g class="bar-grow" style="animation-delay: 0.7s;">
-      <rect x="28" y="298" width="83.26" height="10" rx="5" fill="#8B8FA3" />
-      <rect x="28" y="298" width="794" height="10" fill="url(#shimmer-grad)" clip-path="url(#clip-5)" class="shimmer" style="animation-delay: 1.7999999999999998s;" />
+  <g class="row" style="animation-delay: 0.72s;">
+    <circle cx="34" cy="259" r="5" fill="#563D7C" />
+    <circle cx="34" cy="259" r="5" fill="none" stroke="#563D7C" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.72s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.72s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="263" class="lang-name">CSS</text>
+    <text x="822" y="263" text-anchor="end" class="lang-pct">6.87%</text>
+    <rect x="28" y="272" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-4)">
+      <rect x="28" y="272" width="0" height="12" rx="6" fill="#563D7C">
+        <animate attributeName="width" from="0" to="54.56" dur="0.9s" begin="0.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="272" width="54.56" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.22s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="272" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="1.3199999999999998s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </g>
+  <g class="row" style="animation-delay: 0.9s;">
+    <circle cx="34" cy="305" r="5" fill="#8B8FA3" />
+    <circle cx="34" cy="305" r="5" fill="none" stroke="#8B8FA3" stroke-width="1.6">
+      <animate attributeName="r" values="5;11;5" dur="2.2s" begin="0.9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" begin="0.9s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="309" class="lang-name">Others</text>
+    <text x="822" y="309" text-anchor="end" class="lang-pct">10.49%</text>
+    <rect x="28" y="318" width="794" height="12" rx="6" fill="#292E42" />
+    <g clip-path="url(#clip-5)">
+      <rect x="28" y="318" width="0" height="12" rx="6" fill="#8B8FA3">
+        <animate attributeName="width" from="0" to="83.26" dur="0.9s" begin="0.9s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" />
+      </rect>
+      <rect x="28" y="318" width="83.26" height="12" rx="6" fill="url(#diag-stripes)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.4s" fill="freeze" />
+      </rect>
+      <rect x="-140" y="318" width="140" height="12" fill="url(#shimmer-grad)">
+        <animate attributeName="x" from="-140" to="850" dur="2.4s" begin="1.5s" repeatCount="indefinite" />
+      </rect>
     </g>
   </g>
 </svg>
